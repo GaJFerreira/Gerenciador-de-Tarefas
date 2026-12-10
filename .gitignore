@@ -1,0 +1,29 @@
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Segredos
+**/firebase-key.json
+**/*service-account*.json
+**/*private-key*
+.env
+.env.*
+!.env.example
+
+# IDE / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
